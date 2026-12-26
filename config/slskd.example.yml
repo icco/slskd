@@ -171,6 +171,10 @@
 #         key: <some example string between 16 and 255 characters>
 #         role: readonly # readonly, readwrite, administrator
 #         cidr: 0.0.0.0/0,::/0
+#   cors:
+#     allowed_origins:
+#       - https://app.example.com
+#     allow_credentials: false
 # retention:
 #   search: 10080 # 7 days, in minutes
 #   transfers:
@@ -206,7 +210,7 @@
 #     username: slskd
 #     password: slskd
 # feature:
-#   swagger: false
+#   openapi: false
 # soulseek:
 #   address: vps.slsknet.org
 #   port: 2271

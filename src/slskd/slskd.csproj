@@ -34,11 +34,13 @@
 
   <Target Name="CopyAfterBuild" AfterTargets="AfterBuild">
     <Copy SourceFiles="..\..\LICENSE" DestinationFolder="$(OutDir)" />
+    <Copy SourceFiles="..\..\NOTICE" DestinationFolder="$(OutDir)" />
     <Copy SourceFiles="..\..\config\slskd.example.yml" DestinationFolder="$(OutDir)\config" />
     <Copy SourceFiles="$(OutDir)\slskd.xml" DestinationFolder="$(OutDir)\etc" />
   </Target>
   <Target Name="CopyOnPublish" AfterTargets="Publish">
     <Copy SourceFiles="..\..\LICENSE" DestinationFolder="$(PublishDir)" />
+    <Copy SourceFiles="..\..\NOTICE" DestinationFolder="$(PublishDir)" />
     <Copy SourceFiles="..\..\config\slskd.example.yml" DestinationFolder="$(PublishDir)\config" />
     <Move SourceFiles="$(PublishDir)\slskd.xml" DestinationFolder="$(PublishDir)\etc" />
   </Target>
@@ -79,6 +81,6 @@
     <PackageReference Include="TagLibSharp" Version="2.3.0" />
     <PackageReference Include="Utility.CommandLine.Arguments" Version="6.0.0" />
     <PackageReference Include="Utility.EnvironmentVariables" Version="1.0.5" />
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>
